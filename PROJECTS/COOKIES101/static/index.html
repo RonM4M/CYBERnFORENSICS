@@ -1,15 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>COOOKIEES</title>
+    <title>Home</title>
 </head>
 <body>
-    <form method="get">
-        <button type="submit" formaction="/login">Login</button>
-        <button type=""submit formaction="/register">Register</button>
 
+    <h1>Welcome</h1>
+
+    <form action="/open-login" method="POST">
+        <button type="submit">Login</button>
     </form>
+
+    <form action="/open-register" method="POST">
+        <button type="submit">Register</button>
+    </form>
+
 </body>
 </html>
